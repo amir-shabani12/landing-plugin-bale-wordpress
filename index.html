@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بله‌فرم | اتصال فرم‌های المنتور به پیام‌رسان بله</title>
+<meta name="description" content="افزونه بله‌فرم فرم‌های Elementor Form را به ربات بله متصل می‌کند؛ هر درخواست، سفارش و پیام کاربر لحظه‌ای روی گوشی شما می‌نشیند. بدون کد‌نویسی، امن و مقرون‌به‌صرفه.">
+<meta name="theme-color" content="#00B894">
+<meta property="og:type" content="website">
+<meta property="og:title" content="بله‌فرم | اتصال فرم‌های المنتور به پیام‌رسان بله">
+<meta property="og:description" content="هر فرم المنتور، یک اعلان لحظه‌ای در بله. نصب در ۳ دقیقه، بدون کد‌نویسی.">
+<meta property="og:image" content="assets/bale-logo.svg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300B894'/%3E%3Cpath d='M36 12 18 36h12l-2 16 18-24H34l2-16z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+
+<!-- ============ نوار اعلان ============ -->
+<div class="topbar">
+  <span class="tag">نسخه ۲٫۴</span>
+  اکنون با <strong>المان‌های فرم المنتور ۴.x</strong> و <strong>چند فرم هم‌زمان</strong> سازگار است.
+  <a href="#pricing">دریافت نسخه جدید →</a>
+</div>
+
+<!-- ============ ناوبری ============ -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a class="brand" href="#top" aria-label="بله‌فرم — صفحه اصلی">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path>
+        </svg>
+      </span>
+      <span>
+        بله‌فرم
+        <small>اتصال فرم به پیام‌رسان بله</small>
+      </span>
+    </a>
+
+    <ul class="menu" id="menu">
+      <li><a href="#features">امکانات</a></li>
+      <li><a href="#how">نحوه کار</a></li>
+      <li><a href="#panel">تنظیمات</a></li>
+      <li><a href="#plans">قیمت</a></li>
+      <li><a href="#faq">سوالات</a></li>
+    </ul>
+
+    <div class="nav__cta">
+      <a class="btn btn--primary btn--sm" href="#plans">دانلود رایگان</a>
+      <button class="burger" id="burger" type="button" aria-label="باز و بسته کردن منو" aria-expanded="false" aria-controls="menu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ هیرو ============ -->
+<section class="hero" id="top">
+  <div class="container">
+    <div class="hero__grid">
+
+      <div class="hero__copy" data-reveal>
+        <span class="badge">
+          <span class="badge__dot" aria-hidden="true"></span>
+          افزونه رسمی اتصال <b>Elementor Form</b> به <b>بله</b>
+        </span>
+
+        <h1>
+          هر فرم، یک پیام
+          <span class="hl">لحظه‌ای در بله</span>
+        </h1>
+
+        <p class="hero__lead">
+          بله‌فرم فرم‌هایی که با المنتور می‌سازید را به ربات بله وصل می‌کند؛
+          درخواست‌ها، سفارش‌ها و پیام‌های کاربران همان لحظه در گوشی شما و تیم پشتیبانی ظاهر می‌شود.
+          بدون کد‌نویسی، بدون پنل پیامک، بدون هزینه هر پیام.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary btn--lg" href="#plans">
+            <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            دانلود رایگان افزونه
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#how">
+            <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            نصب در ۳ دقیقه
+          </a>
+        </div>
+
+        <div class="hero__note">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            سازگار با وردپرس ۶.x
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            المنتور ۳ و ۴
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            بدون نیاز به کد
+          </span>
+        </div>
+      </div>
+
+      <!-- تصویر: فرم + جریان داده + چت بله -->
+      <div class="visual" data-reveal>
+        <div class="float-card float-card--a">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg>
+          ارسال در ۰٫۸ ثانیه
+        </div>
+
+        <div class="card-form" aria-hidden="true">
+          <div class="card-form__head">
+            <i></i><i></i><i></i>
+            <span>Elementor Form</span>
+          </div>
+          <h3>درخواست دموی رایگان</h3>
+
+          <div class="field">
+            <label>نام و نام خانوادگی</label>
+            <div class="input is-filled">سارا محمدی</div>
+          </div>
+          <div class="field">
+            <label>شماره موبایل</label>
+            <div class="input is-filled">۰۹۱۲ ۳۴۵ ۶۷۸۹</div>
+          </div>
+          <div class="field">
+            <label>موضوع درخواست</label>
+            <div class="input is-focus">خرید اقساطی<span class="caret"></span></div>
+          </div>
+
+          <div class="submit">ارسال درخواست</div>
+        </div>
+
+        <div class="flow" aria-hidden="true">
+          <span class="flow__pill">ربات بله</span>
+          <span class="flow__line"></span>
+          <span class="flow__pill">وب‌هوک</span>
+        </div>
+
+        <div class="phone" aria-hidden="true">
+          <div class="phone__screen">
+            <div class="phone__bar">
+              <span class="ava">ب</span>
+              <span>
+                <b>فرم‌های سایت من</b>
+                <em>ربات رسمی · آنلاین</em>
+              </span>
+            </div>
+            <div class="phone__body">
+              <span class="chip">فرم جدید · درخواست دمو</span>
+
+              <div class="bubble">
+                <span class="ttl">درخواست دموی رایگان</span>
+                <div class="row"><span>نام</span><b>سارا محمدی</b></div>
+                <div class="row"><span>موبایل</span><b>۰۹۱۲ ۳۴۵ ۶۷۸۹</b></div>
+                <div class="row"><span>موضوع</span><b>خرید اقساطی</b></div>
+                <div class="row"><span>صفحه</span><b>/request-demo</b></div>
+                <div class="meta"><span>همین حالا</span><i>ارسال موفق ✓</i></div>
+              </div>
+
+              <div class="bubble">
+                <b>۲ پیام جدید</b> از فرم «تماس با ما» دریافت شد.
+                <div class="meta"><span>۲ دقیقه پیش</span><i>✓✓</i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="float-card float-card--b">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          توکن رمزنگی‌شده
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ نوار سازگاری ============ -->
+<section class="strip">
+  <div class="container strip__inner">
+    <span class="strip__label">کار می‌کند با:</span>
+
+    <span class="strip__item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M2.5 12h19M12 2.5a15 15 0 0 1 0 19 15 15 0 0 1 0-19z"></path></svg>
+      وردپرس ۶
+    </span>
+
+    <span class="strip__item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4z"></path></svg>
+      Elementor
+    </span>
+
+    <span class="strip__item">
+      <img src="assets/bale-logo.svg" alt="پیام‌رسان بله" width="90" height="40">
+    </span>
+
+    <span class="strip__item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><path d="M3 6h18M16 10a4 4 0 0 1-8 0"></path></svg>
+      WooCommerce
+    </span>
+
+    <span class="strip__item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h10M4 19h7"></path></svg>
+      WPML / چندزبانه
+    </span>
+
+    <span class="strip__item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"></rect><path d="M8 12h8M12 8v8"></path></svg>
+      فرم‌سازهای دیگر
+    </span>
+  </div>
+</section>
+
+<!-- ============ امکانات ============ -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">امکانات</span>
+      <h2>هر چیزی که برای اعلان‌های فوری لازم دارید</h2>
+      <p>از نگاشت فیلدها تا لاگ کامل ارسال؛ همه داخل خود وردپرس، بدون واسط و بدون قطع شدن.</p>
+    </div>
+
+    <div class="features">
+      <article class="feature" data-reveal>
+        <div class="feature__ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg>
+        </div>
+        <h3>ارسال لحظه‌ای</h3>
+        <p>به محض ارسال فرم، پیام ساخته شده و از طریق وب‌هوک رسمی بله روی گوشی شما می‌نشیند؛ معمولاً کمتر از یک ثانیه.</p>
+        <span class="feature__more">بدون تأخیر زمان‌بندی (cron) →</span>
+      </article>
+
+      <article class="feature feature--blue" data-reveal>
+        <div class="feature__ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M21 3l-7 7M8 21H3v-5M3 21l7-7"></path></svg>
+        </div>
+        <h3>نگاشت کامل فیلدها</h3>
+        <p>هر فیلد فرم — متنی، ایمیل، شماره، تاریخ، آپلود فایل، چندگزینه‌ای یا گروهی — را به هر بخش پیام متصل کنید.</p>
+        <span class="feature__more">به‌صورت دستی یا خودکار →</span>
+      </article>
+
+      <article class="feature feature--amber" data-reveal>
+        <div class="feature__ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H7l-3 3z"></path></svg>
+        </div>
+        <h3>قالب پیام دلخواه</h3>
+        <p>با متغیرها و شکلک، متن فارسی مرتب بسازید: «سفارش جدید #۱۲۴ از {نام} به مبلغ {مبلغ} ثبت شد.»</p>
+        <span class="feature__more">پیش‌نمایش زنده دارد →</span>
+      </article>
+
+      <article class="feature feature--green" data-reveal>
+        <div class="feature__ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        </div>
+        <h3>چند گیرنده، چند تیم</h3>
+        <p>درخواست فروش برای تیم فروش، تیکت برای پشتیبانی، سفارش برای انبار؛ هر فرم به گیرنده‌های خودش.</p>
+        <span class="feature__more">برای هر فرم جداگانه →</span>
+      </article>
+
+      <article class="feature" data-reveal>
+        <div class="feature__ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"></path><path d="M7 14l4-4 3 3 5-6"></path></svg>
+        </div>
+        <h3>لاگ و آمار ارسال</h3>
+        <p>تاریخچه کامل هر پیام، وضعیت تحویل، کد خطا و تلاش مجدد خودکار؛ می‌دانید دقیقاً چه چیزی ارسال شده.</p>
+        <span class="feature__more">۹۰ روز نگهداری →</span>
+      </article>
+
+      <article class="feature feature--blue" data-reveal>
+        <div class="feature__ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+        </div>
+        <h3>امنیت واقعی</h3>
+        <p>توکن ربات رمزنگی‌شده در پایگاه‌داده شما ذخیره می‌شود، خروجی‌ها پاک‌سازی می‌شوند و هیچ داده‌ای به سوم‌شخص نمی‌رود.</p>
+        <span class="feature__more">بدون واسطه ثالث →</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ نحوه کار ============ -->
+<section class="section steps-sec" id="how">
+  <div class="container">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">نحوه کار</span>
+      <h2>سه قدم تا اولین پیام</h2>
+      <p>نه فایل php ویرایش می‌شود، نه رشته کدی نوشته می‌شود. میانگین زمان راه‌اندازی کمتر از سه دقیقه است.</p>
+    </div>
+
+    <div class="steps">
+      <article class="step" data-reveal>
+        <div class="step__n">۱</div>
+        <h3>ربات بله بسازید</h3>
+        <p>در پنل سرویس‌های بله یک ربات بسازید و توکن (Token) آن را کپی کنید. این کار یک‌بار انجام می‌شود.</p>
+        <code>https://ble.ir/bot  →  Copy Token</code>
+      </article>
+
+      <article class="step" data-reveal>
+        <div class="step__n">۲</div>
+        <h3>توکن را وارد کنید</h3>
+        <p>به «تنظیمات ← بله‌فرم» بروید، توکن را بچسبانید و ذخیره کنید. اتصال با یک کلیک تست می‌شود.</p>
+        <code>Settings → BaleForm → Verify ✓</code>
+      </article>
+
+      <article class="step" data-reveal>
+        <div class="step__n">۳</div>
+        <h3>فیلدها را متصل کنید</h3>
+        <p>از ویرایشگر المنتور، فرم را انتخاب کنید، فیلدها را به قالب پیام نگاشت کرده و ذخیره بزنید. تمام.</p>
+        <code>Elementor → Form → BaleForm tab</code>
+      </article>
+    </div>
+
+    <p class="sec-foot" data-reveal>
+      پس از آن، هر ارسال فرم — چه با دکمه Submit و چه با AJAX — یک پیام بله تولید می‌کند.
+    </p>
+  </div>
+</section>
+
+<!-- ============ پنل تنظیمات ============ -->
+<section class="section section--alt" id="panel">
+  <div class="container">
+    <div class="showcase">
+      <div class="showcase__copy" data-reveal>
+        <span class="eyebrow">داخل پیشخوان وردپرس</span>
+        <h2>نگاشت فیلدها، همان‌جا که فرم را می‌سازید</h2>
+        <p>
+          بله‌فرم یک تب اختصاصی به تنظیمات فرم المنتور اضافه می‌کند. بدون جابه‌جایی بین صفحه‌ها،
+          بدون خواندن مستندات طولانی؛ فیلد را انتخاب کنید، متغیر را بگذارید، ذخیره کنید.
+        </p>
+
+        <ul class="check-list">
+          <li>
+            <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+            <span><b>پیش‌نمایش زنده پیام</b> پیش از ذخیره، متن نهایی را دقیقاً می‌بینید.</span>
+          </li>
+          <li>
+            <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+            <span><b>شرط ارسال</b> فقط فرم‌هایی که شرطتان را دارند پیام بدهند (مثلاً فقط سفارش‌ها).</span>
+          </li>
+          <li>
+            <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+            <span><b>تست اتصال</b> دکمه تست، یک پیام آزمایشی واقعی برای شما می‌فرستد.</span>
+          </li>
+          <li>
+            <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+            <span><b>کارکرد دوطرفه</b> با پاسخ خودکار، از کاربر هم دعوت به گفت‌وگو کنید.</span>
+          </li>
+        </ul>
+
+        <div class="hero__cta" style="margin-top:28px;margin-bottom:0">
+          <a class="btn btn--dark" href="#pricing">مشاهده نسخه کامل</a>
+        </div>
+      </div>
+
+      <div class="mock-app" data-reveal aria-hidden="true">
+        <div class="mock-app__bar">
+          <i></i><i></i><i></i>
+          <span>wp-admin → Elementor → فرم تماس با ما</span>
+        </div>
+        <div class="mock-app__body">
+          <aside class="mock-side">
+            <b>تنظیمات فرم</b>
+            <a>محتوا</a>
+            <a>عملکرد</a>
+            <a class="on">بله‌فرم</a>
+            <a>شرط‌ها</a>
+            <a>یکپارچگی</a>
+          </aside>
+
+          <div class="mock-main">
+            <h4>نگاشت فیلدها → قالب پیام</h4>
+            <p class="hint">هر فیلد فرم را به یک متغیر در متن پیام تبدیل کنید.</p>
+
+            <div class="map-row">
+              <div class="map-box">نام و نام خانوادگی</div>
+              <div class="map-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg></div>
+              <div class="map-box token">{name}</div>
+            </div>
+
+            <div class="map-row">
+              <div class="map-box">شماره موبایل</div>
+              <div class="map-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg></div>
+              <div class="map-box token">{phone}</div>
+            </div>
+
+            <div class="map-row">
+              <div class="map-box">پیام شما</div>
+              <div class="map-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg></div>
+              <div class="map-box token">{message}</div>
+            </div>
+
+            <div class="tpl">
+              <b>🔔 فرم تماس با ما</b><br>
+              نام: <b>{name}</b> — موبایل: <b>{phone}</b><br>
+              پیام: <b>{message}</b><br>
+              <span style="color:#5e6c84;font-size:12px">صفحه: {page_url} | {time}</span>
+            </div>
+
+            <div class="mock-foot">
+              <span class="save">ذخیره تغییرات</span>
+              <span class="ok">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                اتصال برقرار است
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ آمار ============ -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="stats">
+      <div class="stat" data-reveal>
+        <b><span data-count="12400" data-suffix="+">۰</span></b>
+        <small>نصب فعال</small>
+      </div>
+      <div class="stat" data-reveal>
+        <b><span data-count="0.8" data-decimals="1">۰</span> <span style="font-size:.5em;color:#5e6c84">ثانیه</span></b>
+        <small>میانگین زمان ارسال</small>
+      </div>
+      <div class="stat" data-reveal>
+        <b><span data-count="99.9" data-decimals="1">۰</span><span>٪</span></b>
+        <small>نرخ تحویل پیام</small>
+      </div>
+      <div class="stat" data-reveal>
+        <b><span data-count="0" data-suffix=" تومان">۰</span></b>
+        <small>هزینه هر پیام</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ نظرات ============ -->
+<section class="section section--alt" id="voices">
+  <div class="container">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">تجربه کاربران</span>
+      <h2>تیم‌هایی که دیگر ایمیل فرم را چک نمی‌کنند</h2>
+      <p>از فروشگاه‌های کوچک تا سایت‌های سازمانی با وردپرس ایرانی.</p>
+    </div>
+
+    <div class="quotes">
+      <figure class="quote" data-reveal>
+        <div class="stars">★★★★★</div>
+        <p>قبلاً سفارش‌ها در ایمیل گم می‌شد. الان هر سفارش لحظه‌ای روی گوشی فروشنده می‌آید و سرعت پاسخ‌گویی سه برابر شده. نصبش هم واقعاً دو دقیقه بود.</p>
+        <figcaption class="who">
+          <span class="av av--1">م</span>
+          <span>
+            <b>مریم رستمی</b>
+            <small>مدیر فروشگاه اینترنتی پوشاک</small>
+          </span>
+        </figcaption>
+      </figure>
+
+      <figure class="quote" data-reveal>
+        <div class="stars">★★★★★</div>
+        <p>برای سایت سازمانی‌مان چند فرم جدا داریم؛ هر کدام به تیم خودش پیام می‌دهد. لاگ ارسال هم کمک کرد مشکل یک فرم را سریع پیدا کنیم. پشتیبانی هم سریع جواب داد.</p>
+        <figcaption class="who">
+          <span class="av av--2">ع</span>
+          <span>
+            <b>علی نیک‌فر</b>
+            <small>کارشناس وب، شرکت خدماتی</small>
+          </span>
+        </figcaption>
+      </figure>
+
+      <figure class="quote" data-reveal>
+        <div class="stars">★★★★★</div>
+        <p>هزینه پیامک تراکنشی ماهی چند میلیون بود؛ با بله‌فرم همان اعلان‌ها را رایگان می‌گیریم. رابط کاربری‌اش هم کاملاً فارسی و خواناست.</p>
+        <figcaption class="who">
+          <span class="av av--3">ر</span>
+          <span>
+            <b>رضا کاوه</b>
+            <small>بنیان‌گذار استارتاپ آموزشی</small>
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ قیمت ============ -->
+<section class="section" id="plans">
+  <div class="container">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">قیمت‌گذاری</span>
+      <h2>شروع رایگان، ارتقا در صورت نیاز</h2>
+      <p>هسته افزونه همیشه رایگان است. نسخه حرفه‌ای برای تیم‌هایی که به لاگ، چندگیرنده و پشتیبانی نیاز دارند.</p>
+    </div>
+
+    <div class="plans">
+      <article class="plan" data-reveal>
+        <div class="plan__name">رایگان</div>
+        <p class="plan__desc">برای سایت‌های شخصی و شروع کار؛ بدون محدودیت زمانی.</p>
+        <div class="plan__price">
+          <b class="free">رایگان</b>
+          <span>برای همیشه</span>
+        </div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>۱ فرم فعال</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>ارسال لحظه‌ای نامحدود</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>نگاشت فیلدها و قالب پیام</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>تست اتصال و پیش‌نمایش</li>
+          <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"></path></svg>لاگ و آمار ارسال</li>
+          <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"></path></svg>چند گیرنده</li>
+        </ul>
+        <a class="btn btn--ghost btn--block" href="#top">دانلود رایگان</a>
+        <div class="guarantee">بدون نیاز به کارت بانکی</div>
+      </article>
+
+      <article class="plan plan--hot" data-reveal>
+        <div class="plan__name">حرفه‌ای</div>
+        <p class="plan__desc">برای کسب‌وکارهایی که هر درخواست برایشان مهم است.</p>
+        <div class="plan__price">
+          <b>۴۹۹</b>
+          <span>هزار تومان / یک‌باره</span>
+        </div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>فرم نامحدود</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>لاگ کامل + تلاش مجدد خودکار</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>چند گیرنده برای هر فرم</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>شرط ارسال و فیلدهای انتخابی</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>افزونه‌های فرم دیگر و ووکامرس</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>به‌روزرسانی و پشتیبانی ۱۲ ماه</li>
+        </ul>
+        <a class="btn btn--primary btn--block" href="#cta">خرید نسخه حرفه‌ای</a>
+        <div class="guarantee">۷ روز ضمانت بازگشت وجه</div>
+      </article>
+
+      <article class="plan" data-reveal>
+        <div class="plan__name">سازمانی</div>
+        <p class="plan__desc">برای سایت‌های پرترافیک، چند برند و نیاز به توافق‌نامه و فاکتور رسمی.</p>
+        <div class="plan__price">
+          <b>توافقی</b>
+          <span>بر اساس دامنه</span>
+        </div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>همه امکانات حرفه‌ای</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>چند دامنه و شبکه سایت</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>پشتیبانی اختصاصی و SLA</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>آموزش تیم و مستندسازی</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>قیمت و توافق‌نامه اختصاصی</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>صدور فاکتور رسمی و قرارداد</li>
+        </ul>
+        <a class="btn btn--dark btn--block" href="#cta">تماس با فروش</a>
+        <div class="guarantee">پاسخ در کمتر از یک روز کاری</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ سوالات متداول ============ -->
+<section class="section section--alt" id="faq">
+  <div class="container">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">سوالات متداول</span>
+      <h2>قبل از نصب، این‌ها را بدانید</h2>
+      <p>اگر پاسخ خود را نیافتید، از طریق فرم زیر بنویسید؛ کمتر از یک روز پاسخ می‌دهیم.</p>
+    </div>
+
+    <div class="faq" data-reveal>
+      <div class="q">
+        <button class="q__btn" type="button" aria-expanded="false">
+          ارسال پیام در بله واقعاً رایگان است؟
+          <span class="q__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+        </button>
+        <div class="q__panel"><div>
+          <p>بله. برخلاف پیامک تراکنشی که هر پیام برایتان هزینه دارد، ارسال پیام از طریق ربات بله هزینه‌ای برای شما ندارد و محدودیت تعداد روزانه هم ندارد. فقط کافی است ربات شما فعال بماند.</p>
+        </div></div>
+      </div>
+
+      <div class="q">
+        <button class="q__btn" type="button" aria-expanded="false">
+          آیا به کد‌نویسی یا ویرایش فایل‌های وردپرس نیاز دارم؟
+          <span class="q__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+        </button>
+        <div class="q__panel"><div>
+          <p>خیر. نصب مثل هر افزونه دیگری است و تمام تنظیمات از پیشخوان وردپرس و داخل ویرایشگر المنتور انجام می‌شود. حتی نیازی نیست فایل‌های قالب یا functions.php را باز کنید.</p>
+        </div></div>
+      </div>
+
+      <div class="q">
+        <button class="q__btn" type="button" aria-expanded="false">
+          با فرم‌سازهای غیر از المنتور هم کار می‌کند؟
+          <span class="q__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+        </button>
+        <div class="q__panel"><div>
+          <p>هسته افزونه برای Elementor Form طراحی شده و همان‌جا بهترین تجربه را دارد. در نسخه حرفه‌ای، اتصال به Contact Form 7، WPForms، فرم‌های ووکامرس و هر فرمی که هوک (hook) استاندارد وردپرس داشته باشد فعال می‌شود.</p>
+        </div></div>
+      </div>
+
+      <div class="q">
+        <button class="q__btn" type="button" aria-expanded="false">
+          اطلاعات فرم کجا ذخیره می‌شود؟
+          <span class="q__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+        </button>
+        <div class="q__panel"><div>
+          <p>همه‌چیز روی سرور خودتان می‌ماند؛ توکن ربات رمزنگی‌شده در پایگاه‌داده ذخیره می‌شود و پیام‌ها مستقیم به سرور بله می‌روند. هیچ واسطه ثالثی در میان نیست و افزونه داده‌ای را به سرویس خارجی نمی‌فرستد.</p>
+        </div></div>
+      </div>
+
+      <div class="q">
+        <button class="q__btn" type="button" aria-expanded="false">
+          اگر ربات مسدود شد یا اینترنت قطع بود چه می‌شود؟
+          <span class="q__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+        </button>
+        <div class="q__panel"><div>
+          <p>هر خطا در لاگ ثبت می‌شود و افزونه به‌صورت خودکار چند بار تلاش مجدد می‌کند. از آنجا که اطلاعات فرم ابتدا در خود وردپرس ذخیره می‌شود، هیچ درخواستی گم نمی‌شود و بعد از رفع مشکل قابل ارسال است.</p>
+        </div></div>
+      </div>
+
+      <div class="q">
+        <button class="q__btn" type="button" aria-expanded="false">
+          روی سایت دوزبانه (فارسی/انگلیسی) کار می‌کند؟
+          <span class="q__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+        </button>
+        <div class="q__panel"><div>
+          <p>بله. رابط کاربری افزونه فارسی و راست‌چین است و با WPML و Polylang سازگار است؛ می‌توانید برای هر زبان قالب پیام جدا داشته باشید و اعداد و تاریخ‌ها به شکل درست نمایش داده شوند.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA پایانی ============ -->
+<section class="section cta-sec" id="cta">
+  <div class="container">
+    <div class="cta" data-reveal>
+      <h2>اولین پیام را همین امروز بگیرید</h2>
+      <p>
+        نصب رایگان است، پیکربندی سه دقیقه طول می‌کشد و اگر به هر دلیل راضی نبودید،
+        همان یک کلیک آن را غیرفعال می‌کنید.
+      </p>
+
+      <div class="hero__cta">
+        <a class="btn btn--primary btn--lg" href="#plans">
+          <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          دانلود بله‌فرم
+        </a>
+        <a class="btn btn--ghost btn--lg" href="#faq">پرسش دارید؟ بخوانید</a>
+      </div>
+
+      <div class="hero__note">
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          بدون کارت بانکی
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          سازگار با هسته وردپرس
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          پشتیبانی فارسی
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ فوتر ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="brand" href="#top">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg>
+          </span>
+          <span>
+            بله‌فرم
+            <small>اتصال فرم به پیام‌رسان بله</small>
+          </span>
+        </a>
+        <p class="footer__about">
+          افزونه‌ای وردپرسی برای اتصال امن و لحظه‌ای فرم‌های المنتور به ربات پیام‌رسان بله.
+          ساخته‌شده برای تیم‌های ایرانی که می‌خواهند سریع‌تر پاسخ بدهند.
+        </p>
+      </div>
+
+      <div>
+        <h5>محصول</h5>
+        <ul>
+          <li><a href="#features">امکانات</a></li>
+          <li><a href="#how">نحوه کار</a></li>
+          <li><a href="#panel">تنظیمات</a></li>
+          <li><a href="#plans">قیمت‌گذاری</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>منابع</h5>
+        <ul>
+          <li><a href="#faq">سوالات متداول</a></li>
+          <li><a href="#how">مستندات نصب</a></li>
+          <li><a href="#voices">نظر کاربران</a></li>
+          <li><a href="#cta">تماس با ما</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>ارتباط</h5>
+        <ul>
+          <li><a href="#cta">پشتیبانی فنی</a></li>
+          <li><a href="#plans">خرید نسخه حرفه‌ای</a></li>
+          <li><a href="#top">گزارش مشکل</a></li>
+          <li><a href="#top">تغییرات نسخه</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© ۱۴۰۴ بله‌فرم — تمامی حقوق محفوظ است.</span>
+      <span class="made">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.3-9A5.2 5.2 0 0 1 12 6.6 5.2 5.2 0 0 1 21.3 12C19 16.4 12 21 12 21z"></path></svg>
+        ساخته‌شده در ایران
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
